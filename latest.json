@@ -1,11 +1,11 @@
 {
-  "versionCode": 25,
-  "versionName": "0.14.0",
-  "file": "HikingMaps-0.14.0.apk",
-  "bytes": 10423557,
-  "sha256": "94c1a1726f8ca7fbb3de69aee82c47368832d904c20b002f3de8607f939f8956",
+  "versionCode": 26,
+  "versionName": "0.15.0",
+  "file": "HikingMaps-0.15.0.apk",
+  "bytes": 10427485,
+  "sha256": "e0d3f7eaee2da2fb570cb5d8961491255fbbc2286ba8780659d64b8d10cb84c3",
   "notes": {
-    "en": "Twelve more languages, chosen from a list under Maps.",
-    "de": "Zwölf weitere Sprachen, wählbar in einer Liste unter Karten."
+    "en": "Waypoints and sights show their altitude. The app asks before it resets the step counter.",
+    "de": "Wegpunkte und Sehenswürdigkeiten zeigen ihre Höhe. Vor dem Zurücksetzen des Schrittzählers fragt die App nach."
   }
 }
