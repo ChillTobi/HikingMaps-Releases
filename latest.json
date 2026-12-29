@@ -1,11 +1,11 @@
 {
-  "versionCode": 7,
-  "versionName": "0.6.1",
-  "file": "HikingMaps-0.6.1.apk",
+  "versionCode": 8,
+  "versionName": "0.6.2",
+  "file": "HikingMaps-0.6.2.apk",
   "bytes": 9812025,
-  "sha256": "b7cbd674296d4d321389abad1bdf6b8c89daf29da5be9d05279d6b37cdfea8a4",
+  "sha256": "ede0fe05bf660e8ba4456ba9875d201c595ac0d3f6ccc6c656f8a6258751da59",
   "notes": {
-    "en": "Share the app: shows a QR code of the download page.",
-    "de": "App weitergeben: zeigt einen QR-Code der Download-Seite."
+    "en": "Better tracking: sudden GPS jumps are recognised and left out, and the path is smoother.",
+    "de": "Bessere Ortung: Plötzliche GPS-Sprünge werden erkannt und ausgelassen, der Weg ist glatter."
   }
 }
