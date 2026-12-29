@@ -1,11 +1,11 @@
 {
-  "versionCode": 24,
-  "versionName": "0.13.1",
-  "file": "HikingMaps-0.13.1.apk",
-  "bytes": 10080037,
-  "sha256": "b3272e359420b8bf5458a07db5bbf4181bd337bf24646d2f15867a465d5c4c63",
+  "versionCode": 25,
+  "versionName": "0.14.0",
+  "file": "HikingMaps-0.14.0.apk",
+  "bytes": 10423557,
+  "sha256": "94c1a1726f8ca7fbb3de69aee82c47368832d904c20b002f3de8607f939f8956",
   "notes": {
-    "en": "Test of the new update question. Nothing else has changed.",
-    "de": "Test der neuen Update-Frage. Sonst hat sich nichts geändert."
+    "en": "Twelve more languages, chosen from a list under Maps.",
+    "de": "Zwölf weitere Sprachen, wählbar in einer Liste unter Karten."
   }
 }
