@@ -1,11 +1,11 @@
 {
-  "versionCode": 15,
-  "versionName": "0.9.4",
-  "file": "HikingMaps-0.9.4.apk",
-  "bytes": 9962985,
-  "sha256": "253f4872c2893b8524c5106df580cf19540a36b6cc626e79119e776674b0720f",
+  "versionCode": 16,
+  "versionName": "0.9.5",
+  "file": "HikingMaps-0.9.5.apk",
+  "bytes": 9964725,
+  "sha256": "63db66ca36b0c4d22c6ab310cd6b15ac084e134246bddfe9c405be1eb6b4171c",
   "notes": {
-    "en": "Stop button in the small navigation panel. The QR code for others now downloads the app directly.",
-    "de": "Stopp-Knopf im kleinen Navigationsfeld. Der QR-Code für andere lädt die App jetzt direkt herunter."
+    "en": "The small navigation panel keeps its height with long street names.",
+    "de": "Das kleine Navigationsfeld bleibt auch bei langen Straßennamen gleich hoch."
   }
 }
