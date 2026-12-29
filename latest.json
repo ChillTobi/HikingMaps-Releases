@@ -1,11 +1,11 @@
 {
-  "versionCode": 10,
-  "versionName": "0.8.0",
-  "file": "HikingMaps-0.8.0.apk",
-  "bytes": 9943793,
-  "sha256": "700b4ed2a6ce309ab6cf4e7667c26c9244a1ca01e77bee887e92f8884c23dcd9",
+  "versionCode": 11,
+  "versionName": "0.9.0",
+  "file": "HikingMaps-0.9.0.apk",
+  "bytes": 9944293,
+  "sha256": "6c967c95f5610524200cd5ef257e645bd3ca11520f090654c8b51af877bc6541",
   "notes": {
-    "en": "Spoken directions, also with the screen off. Switch them on with the loudspeaker while navigating or under Tracking.",
-    "de": "Sprachansagen beim Navigieren, auch bei ausgeschaltetem Bildschirm. Einschalten über den Lautsprecher beim Navigieren oder unter Ortung."
+    "en": "Offline maps for all of Europe, in a list you can collapse.",
+    "de": "Offline-Karten für ganz Europa, in einer Liste zum Auf- und Zuklappen."
   }
 }

@@ -1,8 +1,8 @@
 # HikingMaps
 
-Hiking map for Android 8 and later, for Germany and Austria. / Wanderkarte für Android ab Version 8, für Deutschland und Österreich.
+Hiking map for Android 8 and later, with offline maps of Europe. / Wanderkarte für Android ab Version 8, mit Offline-Karten von Europa.
 
-## [Download HikingMaps 0.8.0](https://github.com/ChillTobi/HikingMaps-Releases/raw/main/HikingMaps-0.8.0.apk)
+## [Download HikingMaps 0.9.0](https://github.com/ChillTobi/HikingMaps-Releases/raw/main/HikingMaps-0.9.0.apk)
 
 **English:** Tap the link on your phone and open the downloaded file. Android asks once whether your browser may install apps. After that, the app finds new versions by itself.
 
