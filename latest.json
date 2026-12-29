@@ -1,11 +1,11 @@
 {
-  "versionCode": 17,
-  "versionName": "0.10.0",
-  "file": "HikingMaps-0.10.0.apk",
-  "bytes": 10031197,
-  "sha256": "e6eedeffed395cb2545e67706aef943edc34a86e622d4df4f00e9fe96c577f03",
+  "versionCode": 18,
+  "versionName": "0.11.0",
+  "file": "HikingMaps-0.11.0.apk",
+  "bytes": 10057125,
+  "sha256": "a356b82be7e466d5bed708ce68b39c7d96b7192a9ec7730af62b6d323201db54",
   "notes": {
-    "en": "Highlight sights and waypoints on the map (under Legend). Daily steps with goal and history (under Tracking).",
-    "de": "Sehenswürdigkeiten und Wegpunkte auf der Karte hervorheben (unter Legende). Tägliche Schritte mit Ziel und Verlauf (unter Ortung)."
+    "en": "Highlight sights and waypoints, also only around you (under Legend). Daily steps with goal and history, and measuring your step length (under Tracking).",
+    "de": "Sehenswürdigkeiten und Wegpunkte hervorheben, auch nur in deiner Nähe (unter Legende). Tägliche Schritte mit Ziel und Verlauf, Schrittlänge messen (unter Ortung)."
   }
 }
