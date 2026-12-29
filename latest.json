@@ -1,11 +1,11 @@
 {
-  "versionCode": 16,
-  "versionName": "0.9.5",
-  "file": "HikingMaps-0.9.5.apk",
-  "bytes": 9964725,
-  "sha256": "63db66ca36b0c4d22c6ab310cd6b15ac084e134246bddfe9c405be1eb6b4171c",
+  "versionCode": 17,
+  "versionName": "0.10.0",
+  "file": "HikingMaps-0.10.0.apk",
+  "bytes": 10031197,
+  "sha256": "e6eedeffed395cb2545e67706aef943edc34a86e622d4df4f00e9fe96c577f03",
   "notes": {
-    "en": "The small navigation panel keeps its height with long street names.",
-    "de": "Das kleine Navigationsfeld bleibt auch bei langen Straßennamen gleich hoch."
+    "en": "Highlight sights and waypoints on the map (under Legend). Daily steps with goal and history (under Tracking).",
+    "de": "Sehenswürdigkeiten und Wegpunkte auf der Karte hervorheben (unter Legende). Tägliche Schritte mit Ziel und Verlauf (unter Ortung)."
   }
 }
