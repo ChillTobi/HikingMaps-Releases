@@ -1,11 +1,11 @@
 {
-  "versionCode": 32,
-  "versionName": "0.18.1",
-  "file": "HikingMaps-0.18.1.apk",
-  "bytes": 11106425,
-  "sha256": "fe826f51c85f60f0aef0be6b45bb54e8c9e1bca403901381b8f8eb3b2c4d2449",
+  "versionCode": 33,
+  "versionName": "0.18.2",
+  "file": "HikingMaps-0.18.2.apk",
+  "bytes": 11106429,
+  "sha256": "373a4974bc27cc4087e3b49e7de79a7ed093d760ff380471bd0b1316b1695cee",
   "notes": {
-    "en": "If the map stays empty, the app now shows why and keeps trying. Smaller wind arrows. Weather maps also under Trips.",
-    "de": "Bleibt die Karte leer, zeigt die App jetzt den Grund und versucht es weiter. Kleinere Windpfeile. Wetterkarten auch unter Touren."
+    "en": "Weather on the map: the temperature scale now reaches from -50 to above 40 °C.",
+    "de": "Wetter auf der Karte: Die Temperaturskala reicht jetzt von -50 bis über 40 °C."
   }
 }
