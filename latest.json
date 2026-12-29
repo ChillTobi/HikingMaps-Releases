@@ -1,11 +1,11 @@
 {
-  "versionCode": 20,
-  "versionName": "0.11.2",
-  "file": "HikingMaps-0.11.2.apk",
-  "bytes": 10075373,
-  "sha256": "aff8e91e72cacef49c2130c24ed9b96af21defcf4387c72ed92cfa9db07881df",
+  "versionCode": 21,
+  "versionName": "0.12.0",
+  "file": "HikingMaps-0.12.0.apk",
+  "bytes": 10077785,
+  "sha256": "93ce75fd5108f3e463fb3b282a080a99e236aaaaf6e62736cb7ee8aecdbe14cc",
   "notes": {
-    "en": "The compass note is small and disappears with a tap.",
-    "de": "Der Kompass-Hinweis ist klein und verschwindet beim Antippen."
+    "en": "Distances of recorded trips follow the paths. New button: Start new track. The compass note is small and disappears with a tap.",
+    "de": "Strecken aufgezeichneter Touren folgen den Wegen. Neuer Knopf: Neuen Track starten. Der Kompass-Hinweis ist klein und verschwindet beim Antippen."
   }
 }
