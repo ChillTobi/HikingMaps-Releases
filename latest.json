@@ -1,11 +1,11 @@
 {
-  "versionCode": 5,
-  "versionName": "0.5.0",
-  "file": "HikingMaps-0.5.0.apk",
-  "bytes": 9727761,
-  "sha256": "eeab415d30cd29d03a1b096401b2ea06b65e4cbfa5bd1fe7bbbc9340d49dfd08",
+  "versionCode": 6,
+  "versionName": "0.6.0",
+  "file": "HikingMaps-0.6.0.apk",
+  "bytes": 9809381,
+  "sha256": "d3edabae3b06a5f61564f4a54fb53ba93cd1e751013a299dda0f211b63e06a99",
   "notes": {
-    "en": "GPX export and import, air pressure and height, walking direction in any phone position with sensor calibration, GPS supported by steps, GPS intervals up to 1 day.",
-    "de": "GPX-Export und -Import, Luftdruck und Höhe, Gehrichtung in jeder Handyhaltung mit Sensor-Kalibrierung, GPS mit Schritten unterstützt, GPS-Abstände bis 1 Tag."
+    "en": "Share offline maps: save them in a folder, import them, or send them to another phone over Wi-Fi.",
+    "de": "Offline-Karten teilen: in einem Ordner speichern, importieren oder über WLAN an ein anderes Handy senden."
   }
 }
