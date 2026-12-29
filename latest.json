@@ -1,11 +1,11 @@
 {
-  "versionCode": 8,
-  "versionName": "0.6.2",
-  "file": "HikingMaps-0.6.2.apk",
-  "bytes": 9812025,
-  "sha256": "ede0fe05bf660e8ba4456ba9875d201c595ac0d3f6ccc6c656f8a6258751da59",
+  "versionCode": 9,
+  "versionName": "0.7.0",
+  "file": "HikingMaps-0.7.0.apk",
+  "bytes": 9896881,
+  "sha256": "a390675bf0b754de5fa9bc44270c8f198c2b6ca2de002d33208d89534f4bd0e4",
   "notes": {
-    "en": "Better tracking: sudden GPS jumps are recognised and left out, and the path is smoother.",
-    "de": "Bessere Ortung: Plötzliche GPS-Sprünge werden erkannt und ausgelassen, der Weg ist glatter."
+    "en": "Navigation along paths and streets. Gaps in tracks and trips are filled along known paths. Language choice. Waypoints and trips can be shared over Wi-Fi.",
+    "de": "Navigation auf Wegen und Straßen. Lücken in Tracks und Touren werden auf bekannten Wegen ergänzt. Sprachauswahl. Wegpunkte und Touren lassen sich über WLAN teilen."
   }
 }
