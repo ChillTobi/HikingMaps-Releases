@@ -1,11 +1,11 @@
 {
-  "versionCode": 33,
-  "versionName": "0.18.2",
-  "file": "HikingMaps-0.18.2.apk",
+  "versionCode": 34,
+  "versionName": "0.18.3",
+  "file": "HikingMaps-0.18.3.apk",
   "bytes": 11106429,
-  "sha256": "373a4974bc27cc4087e3b49e7de79a7ed093d760ff380471bd0b1316b1695cee",
+  "sha256": "df37a003a83871fa061dee4da20c9de35a7c4f030682bcf9080c0b0280b5eb0d",
   "notes": {
-    "en": "Weather on the map: the temperature scale now reaches from -50 to above 40 °C.",
-    "de": "Wetter auf der Karte: Die Temperaturskala reicht jetzt von -50 bis über 40 °C."
+    "en": "Weather on the map is now under Trips, below the forecast. Plan a trip and Import GPX are side by side.",
+    "de": "Wetter auf der Karte ist jetzt unter Touren, unter der Vorhersage. Tour planen und GPX importieren stehen nebeneinander."
   }
 }
