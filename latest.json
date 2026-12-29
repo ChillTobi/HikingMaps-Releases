@@ -1,11 +1,11 @@
 {
-  "versionCode": 23,
-  "versionName": "0.13.0",
-  "file": "HikingMaps-0.13.0.apk",
-  "bytes": 10080041,
-  "sha256": "1516d405efd5d62e3c1f5cf0a6d02782cf24217612950ff5fb5d50beb39687cd",
+  "versionCode": 24,
+  "versionName": "0.13.1",
+  "file": "HikingMaps-0.13.1.apk",
+  "bytes": 10080037,
+  "sha256": "b3272e359420b8bf5458a07db5bbf4181bd337bf24646d2f15867a465d5c4c63",
   "notes": {
-    "en": "When there is a new version, the Maps tab asks to download and install it.",
-    "de": "Gibt es eine neue Version, fragt die App unter Karten, ob sie sie laden und installieren soll."
+    "en": "Test of the new update question. Nothing else has changed.",
+    "de": "Test der neuen Update-Frage. Sonst hat sich nichts geändert."
   }
 }
