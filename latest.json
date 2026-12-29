@@ -1,11 +1,11 @@
 {
-  "versionCode": 11,
-  "versionName": "0.9.0",
-  "file": "HikingMaps-0.9.0.apk",
-  "bytes": 9944293,
-  "sha256": "6c967c95f5610524200cd5ef257e645bd3ca11520f090654c8b51af877bc6541",
+  "versionCode": 12,
+  "versionName": "0.9.1",
+  "file": "HikingMaps-0.9.1.apk",
+  "bytes": 9944265,
+  "sha256": "2ae061b1fb4512848f588f4e64514f174cfe9fbb6904d73cd7fa25d220d4b85e",
   "notes": {
-    "en": "Offline maps for all of Europe, in a list you can collapse.",
-    "de": "Offline-Karten für ganz Europa, in einer Liste zum Auf- und Zuklappen."
+    "en": "Fixed: buttons next to each other had different heights with larger text.",
+    "de": "Behoben: Knöpfe nebeneinander waren bei größerer Schrift verschieden hoch."
   }
 }
