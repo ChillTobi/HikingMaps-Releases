@@ -1,11 +1,11 @@
 {
-  "versionCode": 35,
-  "versionName": "0.19.0",
-  "file": "HikingMaps-0.19.0.apk",
-  "bytes": 11109657,
-  "sha256": "30394e9e085d937b7c79badf019f4a2a207b2a89aa935d39a06f82c3d50b56f2",
+  "versionCode": 36,
+  "versionName": "0.19.1",
+  "file": "HikingMaps-0.19.1.apk",
+  "bytes": 11112861,
+  "sha256": "cb5e5e2ab8d70a733b06bbc92170c59379e0065821305574b2c66361e7532e49",
   "notes": {
-    "en": "The large compass now shows the inclination of the phone in degrees and percent. Lay it on a slope to measure it.",
-    "de": "Der große Kompass zeigt jetzt die Neigung des Handys in Grad und Prozent. Zum Messen auf den Hang legen."
+    "en": "Warnings on the map: a note now names countries without warnings in view and when they were last checked.",
+    "de": "Warnungen auf der Karte: Ein Hinweis nennt jetzt Länder ohne Warnungen im Ausschnitt und die Zeit der letzten Prüfung."
   }
 }
