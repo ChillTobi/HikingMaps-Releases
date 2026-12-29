@@ -1,11 +1,11 @@
 {
-  "versionCode": 28,
-  "versionName": "0.16.1",
-  "file": "HikingMaps-0.16.1.apk",
+  "versionCode": 29,
+  "versionName": "0.16.2",
+  "file": "HikingMaps-0.16.2.apk",
   "bytes": 10544929,
-  "sha256": "b9f0e288ba0e97375239fa971f7e25531ced1474d7ddd75b06363d80976f29f2",
+  "sha256": "05a34c6aca6717e04fcd68c8072fdbf6d5dbae6e45322230241eb9ea8541f468",
   "notes": {
-    "en": "Sources are now under Maps, below App. New since 0.15.0: large compass with magnetic field in µT, sunrise, sunset and weather under Trips, weather on the map, routes that prefer hiking trails or avoid main and country roads.",
-    "de": "Die Quellen stehen jetzt unter Karten, unterhalb von App. Neu seit 0.15.0: großer Kompass mit Magnetfeld in µT, Sonnenaufgang, Sonnenuntergang und Wetter unter Touren, Wetter auf der Karte, Routen, die Wanderwege bevorzugen oder Haupt- und Landstraßen meiden."
+    "en": "Waypoints can be deleted right after tapping them on the map; the app asks first. Sources are now under Maps, below App. New since 0.15.0: large compass with magnetic field in µT, sunrise, sunset and weather under Trips, weather on the map, routes that prefer hiking trails or avoid main and country roads.",
+    "de": "Wegpunkte lassen sich nach dem Antippen auf der Karte löschen; die App fragt vorher nach. Die Quellen stehen jetzt unter Karten, unterhalb von App. Neu seit 0.15.0: großer Kompass mit Magnetfeld in µT, Sonnenaufgang, Sonnenuntergang und Wetter unter Touren, Wetter auf der Karte, Routen, die Wanderwege bevorzugen oder Haupt- und Landstraßen meiden."
   }
 }
