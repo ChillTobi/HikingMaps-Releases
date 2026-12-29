@@ -1,11 +1,11 @@
 {
-  "versionCode": 9,
-  "versionName": "0.7.0",
-  "file": "HikingMaps-0.7.0.apk",
-  "bytes": 9896881,
-  "sha256": "a390675bf0b754de5fa9bc44270c8f198c2b6ca2de002d33208d89534f4bd0e4",
+  "versionCode": 10,
+  "versionName": "0.8.0",
+  "file": "HikingMaps-0.8.0.apk",
+  "bytes": 9943793,
+  "sha256": "700b4ed2a6ce309ab6cf4e7667c26c9244a1ca01e77bee887e92f8884c23dcd9",
   "notes": {
-    "en": "Navigation along paths and streets. Gaps in tracks and trips are filled along known paths. Language choice. Waypoints and trips can be shared over Wi-Fi.",
-    "de": "Navigation auf Wegen und Straßen. Lücken in Tracks und Touren werden auf bekannten Wegen ergänzt. Sprachauswahl. Wegpunkte und Touren lassen sich über WLAN teilen."
+    "en": "Spoken directions, also with the screen off. Switch them on with the loudspeaker while navigating or under Tracking.",
+    "de": "Sprachansagen beim Navigieren, auch bei ausgeschaltetem Bildschirm. Einschalten über den Lautsprecher beim Navigieren oder unter Ortung."
   }
 }
