@@ -1,11 +1,11 @@
 {
-  "versionCode": 13,
-  "versionName": "0.9.2",
-  "file": "HikingMaps-0.9.2.apk",
-  "bytes": 9961481,
-  "sha256": "ddb355a6523be25f6874a68834d7488242710c69ac19b272c626d394e31f3a13",
+  "versionCode": 14,
+  "versionName": "0.9.3",
+  "file": "HikingMaps-0.9.3.apk",
+  "bytes": 9962785,
+  "sha256": "5bcfecea76a402a182fe3dd066c869631c8beb0570e09e271c2c0f05cca9ff42",
   "notes": {
-    "en": "Navigation now has Start and Stop buttons. While navigating, the top panel is green and shows the directions.",
-    "de": "Die Navigation hat jetzt Knöpfe zum Starten und Stoppen. Beim Navigieren ist das obere Feld grün und zeigt die Anweisungen."
+    "en": "The navigation panel can be minimized to direction and arrival time.",
+    "de": "Das Navigationsfeld lässt sich auf Richtung und Ankunftszeit verkleinern."
   }
 }
