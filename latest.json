@@ -1,11 +1,11 @@
 {
-  "versionCode": 29,
-  "versionName": "0.16.2",
-  "file": "HikingMaps-0.16.2.apk",
-  "bytes": 10544929,
-  "sha256": "05a34c6aca6717e04fcd68c8072fdbf6d5dbae6e45322230241eb9ea8541f468",
+  "versionCode": 30,
+  "versionName": "0.17.0",
+  "file": "HikingMaps-0.17.0.apk",
+  "bytes": 11078653,
+  "sha256": "2f4a45afe3c200ea50f0b5b9892bfbcbed30c6c2a24eecde47946d20c4732f2a",
   "notes": {
-    "en": "Waypoints can be deleted right after tapping them on the map; the app asks first. Sources are now under Maps, below App. New since 0.15.0: large compass with magnetic field in µT, sunrise, sunset and weather under Trips, weather on the map, routes that prefer hiking trails or avoid main and country roads.",
-    "de": "Wegpunkte lassen sich nach dem Antippen auf der Karte löschen; die App fragt vorher nach. Die Quellen stehen jetzt unter Karten, unterhalb von App. Neu seit 0.15.0: großer Kompass mit Magnetfeld in µT, Sonnenaufgang, Sonnenuntergang und Wetter unter Touren, Wetter auf der Karte, Routen, die Wanderwege bevorzugen oder Haupt- und Landstraßen meiden."
+    "en": "Weather on the map: official warnings for 37 European countries, new layers for floods (coast included) and fires. Tap a coloured area to read the warning.",
+    "de": "Wetter auf der Karte: amtliche Warnungen für 37 Länder Europas, neue Ebenen für Hochwasser (auch an der Küste) und Brände. Tippe auf eine farbige Fläche, um die Warnung zu lesen."
   }
 }
