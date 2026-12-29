@@ -1,11 +1,11 @@
 {
-  "versionCode": 19,
-  "versionName": "0.11.1",
-  "file": "HikingMaps-0.11.1.apk",
-  "bytes": 10075433,
-  "sha256": "85b725f3a6038dc511d3264c2643f7e2aab1f65000fd755f17a81be59f09ca83",
+  "versionCode": 20,
+  "versionName": "0.11.2",
+  "file": "HikingMaps-0.11.2.apk",
+  "bytes": 10075373,
+  "sha256": "aff8e91e72cacef49c2130c24ed9b96af21defcf4387c72ed92cfa9db07881df",
   "notes": {
-    "en": "Reset the current track; the app offers to save it as a trip first (under Trips).",
-    "de": "Aktuellen Track zurücksetzen; die App bietet vorher an, ihn als Tour zu speichern (unter Touren)."
+    "en": "The compass note is small and disappears with a tap.",
+    "de": "Der Kompass-Hinweis ist klein und verschwindet beim Antippen."
   }
 }
