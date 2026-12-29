@@ -1,0 +1,11 @@
+{
+  "versionCode": 4,
+  "versionName": "0.4.0",
+  "file": "HikingMaps-0.4.0.apk",
+  "bytes": 9639593,
+  "sha256": "e991568ce2022e464b01a2715a13b49c95800b38f0bfd8ad07d1c0a59c18c156",
+  "notes": {
+    "en": "Updates inside the app, maps in a list per country.",
+    "de": "Updates direkt in der App, Karten als Liste je Land."
+  }
+}
