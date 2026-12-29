@@ -1,11 +1,11 @@
 {
-  "versionCode": 22,
-  "versionName": "0.12.1",
-  "file": "HikingMaps-0.12.1.apk",
-  "bytes": 10079161,
-  "sha256": "2a882b60dbd38f66eceb83bcfcef6cd7c1858be84a9146184004653f088480f5",
+  "versionCode": 23,
+  "versionName": "0.13.0",
+  "file": "HikingMaps-0.13.0.apk",
+  "bytes": 10080041,
+  "sha256": "1516d405efd5d62e3c1f5cf0a6d02782cf24217612950ff5fb5d50beb39687cd",
   "notes": {
-    "en": "New waypoint type: Interesting point. Waypoints can have a description. Distances of recorded trips follow the paths. New button: Start new track.",
-    "de": "Neuer Wegpunkt-Typ: Interessanter Ort. Wegpunkte können eine Beschreibung haben. Strecken aufgezeichneter Touren folgen den Wegen. Neuer Knopf: Neuen Track starten."
+    "en": "When there is a new version, the Maps tab asks to download and install it.",
+    "de": "Gibt es eine neue Version, fragt die App unter Karten, ob sie sie laden und installieren soll."
   }
 }
