@@ -1,11 +1,11 @@
 {
-  "versionCode": 6,
-  "versionName": "0.6.0",
-  "file": "HikingMaps-0.6.0.apk",
-  "bytes": 9809381,
-  "sha256": "d3edabae3b06a5f61564f4a54fb53ba93cd1e751013a299dda0f211b63e06a99",
+  "versionCode": 7,
+  "versionName": "0.6.1",
+  "file": "HikingMaps-0.6.1.apk",
+  "bytes": 9812025,
+  "sha256": "b7cbd674296d4d321389abad1bdf6b8c89daf29da5be9d05279d6b37cdfea8a4",
   "notes": {
-    "en": "Share offline maps: save them in a folder, import them, or send them to another phone over Wi-Fi.",
-    "de": "Offline-Karten teilen: in einem Ordner speichern, importieren oder über WLAN an ein anderes Handy senden."
+    "en": "Share the app: shows a QR code of the download page.",
+    "de": "App weitergeben: zeigt einen QR-Code der Download-Seite."
   }
 }
