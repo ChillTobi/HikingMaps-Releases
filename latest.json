@@ -1,11 +1,11 @@
 {
-  "versionCode": 31,
-  "versionName": "0.18.0",
-  "file": "HikingMaps-0.18.0.apk",
-  "bytes": 11082861,
-  "sha256": "174351dfd9fb0bf8a265a9eee9dbd1220b3de4bd9310200c0ddfc991a4cc6775",
+  "versionCode": 32,
+  "versionName": "0.18.1",
+  "file": "HikingMaps-0.18.1.apk",
+  "bytes": 11106425,
+  "sha256": "fe826f51c85f60f0aef0be6b45bb54e8c9e1bca403901381b8f8eb3b2c4d2449",
   "notes": {
-    "en": "Weather on the map: new wind layer with direction and speed in km/h.",
-    "de": "Wetter auf der Karte: neue Ebene Wind mit Richtung und Geschwindigkeit in km/h."
+    "en": "If the map stays empty, the app now shows why and keeps trying. Smaller wind arrows. Weather maps also under Trips.",
+    "de": "Bleibt die Karte leer, zeigt die App jetzt den Grund und versucht es weiter. Kleinere Windpfeile. Wetterkarten auch unter Touren."
   }
 }
