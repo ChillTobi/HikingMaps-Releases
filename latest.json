@@ -1,11 +1,11 @@
 {
-  "versionCode": 26,
-  "versionName": "0.15.0",
-  "file": "HikingMaps-0.15.0.apk",
-  "bytes": 10427485,
-  "sha256": "e0d3f7eaee2da2fb570cb5d8961491255fbbc2286ba8780659d64b8d10cb84c3",
+  "versionCode": 27,
+  "versionName": "0.16.0",
+  "file": "HikingMaps-0.16.0.apk",
+  "bytes": 10544837,
+  "sha256": "4f894f9271bd2ee6093187dbc3421ed89d7dc1d05bb23e47bf9bd00c6e4e9340",
   "notes": {
-    "en": "Waypoints and sights show their altitude. The app asks before it resets the step counter.",
-    "de": "Wegpunkte und Sehenswürdigkeiten zeigen ihre Höhe. Vor dem Zurücksetzen des Schrittzählers fragt die App nach."
+    "en": "Large compass with magnetic field in µT. Sunrise, sunset and weather under Trips. Weather on the map: temperature, clouds, rain, lightning, snow, fog, ice. Routes can prefer hiking trails and avoid main and country roads. The radius for sights is shown at the slider.",
+    "de": "Großer Kompass mit Magnetfeld in µT. Sonnenaufgang, Sonnenuntergang und Wetter unter Touren. Wetter auf der Karte: Temperatur, Wolken, Regen, Blitze, Schnee, Nebel, Eis. Routen können Wanderwege bevorzugen und Haupt- und Landstraßen meiden. Der Umkreis für Orte steht jetzt am Schieberegler."
   }
 }
