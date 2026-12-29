@@ -1,11 +1,11 @@
 {
-  "versionCode": 37,
-  "versionName": "0.20.0",
-  "file": "HikingMaps-0.20.0.apk",
-  "bytes": 11130365,
-  "sha256": "99a8a560a5480e692ad0cd845c4693b0c3dc526c3bb7e57346498be9acf42e16",
+  "versionCode": 38,
+  "versionName": "0.21.0",
+  "file": "HikingMaps-0.21.0.apk",
+  "bytes": 11132377,
+  "sha256": "953a15c40343e40a056be395f82a1141767ed79bf79c3e6accc282a691866f19",
   "notes": {
-    "en": "Temperature and wind above the map, if the weather is switched on under Maps. Sun and weather moved from Trips to Maps.",
-    "de": "Temperatur und Wind über der Karte, wenn das Wetter unter Karten eingeschaltet ist. Sonne und Wetter sind jetzt unter Karten statt Touren."
+    "en": "Snow on the map now shows the depth in centimetres, for all of Europe.",
+    "de": "Schnee auf der Karte zeigt jetzt die Höhe in Zentimetern, für ganz Europa."
   }
 }
