@@ -1,11 +1,11 @@
 {
-  "versionCode": 30,
-  "versionName": "0.17.0",
-  "file": "HikingMaps-0.17.0.apk",
-  "bytes": 11078653,
-  "sha256": "2f4a45afe3c200ea50f0b5b9892bfbcbed30c6c2a24eecde47946d20c4732f2a",
+  "versionCode": 31,
+  "versionName": "0.18.0",
+  "file": "HikingMaps-0.18.0.apk",
+  "bytes": 11082861,
+  "sha256": "174351dfd9fb0bf8a265a9eee9dbd1220b3de4bd9310200c0ddfc991a4cc6775",
   "notes": {
-    "en": "Weather on the map: official warnings for 37 European countries, new layers for floods (coast included) and fires. Tap a coloured area to read the warning.",
-    "de": "Wetter auf der Karte: amtliche Warnungen für 37 Länder Europas, neue Ebenen für Hochwasser (auch an der Küste) und Brände. Tippe auf eine farbige Fläche, um die Warnung zu lesen."
+    "en": "Weather on the map: new wind layer with direction and speed in km/h.",
+    "de": "Wetter auf der Karte: neue Ebene Wind mit Richtung und Geschwindigkeit in km/h."
   }
 }
