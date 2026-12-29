@@ -1,11 +1,11 @@
 {
-  "versionCode": 27,
-  "versionName": "0.16.0",
-  "file": "HikingMaps-0.16.0.apk",
-  "bytes": 10544837,
-  "sha256": "4f894f9271bd2ee6093187dbc3421ed89d7dc1d05bb23e47bf9bd00c6e4e9340",
+  "versionCode": 28,
+  "versionName": "0.16.1",
+  "file": "HikingMaps-0.16.1.apk",
+  "bytes": 10544929,
+  "sha256": "b9f0e288ba0e97375239fa971f7e25531ced1474d7ddd75b06363d80976f29f2",
   "notes": {
-    "en": "Large compass with magnetic field in µT. Sunrise, sunset and weather under Trips. Weather on the map: temperature, clouds, rain, lightning, snow, fog, ice. Routes can prefer hiking trails and avoid main and country roads. The radius for sights is shown at the slider.",
-    "de": "Großer Kompass mit Magnetfeld in µT. Sonnenaufgang, Sonnenuntergang und Wetter unter Touren. Wetter auf der Karte: Temperatur, Wolken, Regen, Blitze, Schnee, Nebel, Eis. Routen können Wanderwege bevorzugen und Haupt- und Landstraßen meiden. Der Umkreis für Orte steht jetzt am Schieberegler."
+    "en": "Sources are now under Maps, below App. New since 0.15.0: large compass with magnetic field in µT, sunrise, sunset and weather under Trips, weather on the map, routes that prefer hiking trails or avoid main and country roads.",
+    "de": "Die Quellen stehen jetzt unter Karten, unterhalb von App. Neu seit 0.15.0: großer Kompass mit Magnetfeld in µT, Sonnenaufgang, Sonnenuntergang und Wetter unter Touren, Wetter auf der Karte, Routen, die Wanderwege bevorzugen oder Haupt- und Landstraßen meiden."
   }
 }
