@@ -1,11 +1,11 @@
 {
-  "versionCode": 61,
-  "versionName": "0.32.7",
-  "file": "HikingMaps-0.32.7.apk",
-  "bytes": 11529691,
-  "sha256": "56d78a869fdc1bf792c943b221fe9790d0d52dcecf97cff7269c047f06a7beca",
+  "versionCode": 62,
+  "versionName": "0.33.0",
+  "file": "HikingMaps-0.33.0.apk",
+  "bytes": 12264335,
+  "sha256": "9ac34d6a8b7fd0b672abb7e0354bb3c0868504d3622979f1126d7749fa42e57f",
   "notes": {
-    "en": "GPX export under Trips now saves only trips. Waypoints are exported under Waypoints.",
-    "de": "GPX-Export unter Touren speichert jetzt nur Touren. Wegpunkte exportierst du unter Wegpunkte."
+    "en": "16 new languages, from Albanian to Ukrainian. New offline map: Canary Islands. Portugal now has contour lines for Madeira.",
+    "de": "16 neue Sprachen, von Albanisch bis Ukrainisch. Neue Offline-Karte: Kanarische Inseln. Portugal hat jetzt Höhenlinien für Madeira."
   }
 }
