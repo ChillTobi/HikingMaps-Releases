@@ -1,11 +1,11 @@
 {
-  "versionCode": 51,
-  "versionName": "0.29.0",
-  "file": "HikingMaps-0.29.0.apk",
-  "bytes": 11453083,
-  "sha256": "799304a5a552ef98bcca42479e16476f8521bb8abd1bd3fe97b091981c577dfb",
+  "versionCode": 52,
+  "versionName": "0.30.0",
+  "file": "HikingMaps-0.30.0.apk",
+  "bytes": 11461719,
+  "sha256": "5672f855d1e58f40017cee90d7de6e0cfe9caa60d60fb47ba5c068f24a62946a",
   "notes": {
-    "en": "Share waypoints and trips via messenger or Bluetooth, marked public or private. Trips have an overview with height profile, summits and huts. Many more huts are found.",
-    "de": "Wegpunkte und Touren per Messenger oder Bluetooth teilen, öffentlich oder privat markiert. Touren haben eine Übersicht mit Höhenprofil, Gipfeln und Hütten. Viel mehr Hütten werden gefunden."
+    "en": "New waypoint types: mushrooms, plants, animals, bushcraft, fishing and hunting. They are private by default.",
+    "de": "Neue Wegpunkt-Arten: Pilze, Pflanzen, Tiere, Bushcraft, Angeln und Jagd. Sie sind standardmäßig privat."
   }
 }
