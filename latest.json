@@ -1,11 +1,11 @@
 {
-  "versionCode": 54,
-  "versionName": "0.32.0",
-  "file": "HikingMaps-0.32.0.apk",
+  "versionCode": 55,
+  "versionName": "0.32.1",
+  "file": "HikingMaps-0.32.1.apk",
   "bytes": 11530715,
-  "sha256": "0843f031a3f09bd34cba035e4da450f85f5276c57568f0328b0aa1e913807033",
+  "sha256": "e8753520661988d37609437c8e5d70a793c3cf0c3439735a140dc442a86287d5",
   "notes": {
-    "en": "Search for towns, sights and coordinates. Show sights around any point on the map. GPS positions are blue points with coordinates while your steps are followed.",
-    "de": "Suche nach Orten, Sehenswürdigkeiten und Koordinaten. Sehenswertes rund um jeden Punkt auf der Karte zeigen. GPS-Positionen erscheinen bei Schritten + Kompass als blaue Punkte mit Koordinaten."
+    "en": "Updates no longer fail when a newer version has been published in the meantime.",
+    "de": "Updates schlagen nicht mehr fehl, wenn inzwischen eine neuere Version erschienen ist."
   }
 }
