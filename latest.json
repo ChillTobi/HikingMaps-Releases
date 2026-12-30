@@ -1,11 +1,11 @@
 {
-  "versionCode": 53,
-  "versionName": "0.31.0",
-  "file": "HikingMaps-0.31.0.apk",
-  "bytes": 11467247,
-  "sha256": "dbb2e0c83637179991705d3ff7627ca192b732b1c9ddbdb1589b70f45e54ee99",
+  "versionCode": 54,
+  "versionName": "0.32.0",
+  "file": "HikingMaps-0.32.0.apk",
+  "bytes": 11530715,
+  "sha256": "0843f031a3f09bd34cba035e4da450f85f5276c57568f0328b0aa1e913807033",
   "notes": {
-    "en": "Waypoints can be hidden on the map, one by one or all at once. New waypoint type: climbing.",
-    "de": "Wegpunkte lassen sich auf der Karte ausblenden, einzeln oder alle zusammen. Neue Wegpunkt-Art: Klettern."
+    "en": "Search for towns, sights and coordinates. Show sights around any point on the map. GPS positions are blue points with coordinates while your steps are followed.",
+    "de": "Suche nach Orten, Sehenswürdigkeiten und Koordinaten. Sehenswertes rund um jeden Punkt auf der Karte zeigen. GPS-Positionen erscheinen bei Schritten + Kompass als blaue Punkte mit Koordinaten."
   }
 }
