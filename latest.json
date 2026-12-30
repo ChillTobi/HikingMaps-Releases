@@ -1,11 +1,11 @@
 {
-  "versionCode": 50,
-  "versionName": "0.28.0",
-  "file": "HikingMaps-0.28.0.apk",
-  "bytes": 11398291,
-  "sha256": "30f28afc083c2dea2fe0c46f26b14f80a900daccb9f4888353875b188d360474",
+  "versionCode": 51,
+  "versionName": "0.29.0",
+  "file": "HikingMaps-0.29.0.apk",
+  "bytes": 11453083,
+  "sha256": "799304a5a552ef98bcca42479e16476f8521bb8abd1bd3fe97b091981c577dfb",
   "notes": {
-    "en": "New signs under Legend: campsites, camper sites and trekking camps from the offline maps.",
-    "de": "Neue Zeichen unter Legende: Campingplätze, Wohnmobilstellplätze und Trekkingplätze aus den Offline-Karten."
+    "en": "Share waypoints and trips via messenger or Bluetooth, marked public or private. Trips have an overview with height profile, summits and huts. Many more huts are found.",
+    "de": "Wegpunkte und Touren per Messenger oder Bluetooth teilen, öffentlich oder privat markiert. Touren haben eine Übersicht mit Höhenprofil, Gipfeln und Hütten. Viel mehr Hütten werden gefunden."
   }
 }
