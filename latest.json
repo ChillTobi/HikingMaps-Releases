@@ -1,11 +1,11 @@
 {
-  "versionCode": 43,
-  "versionName": "0.24.1",
-  "file": "HikingMaps-0.24.1.apk",
-  "bytes": 11347531,
-  "sha256": "fbf04bfef10150634f4f42a3a6cedf90d8d951dfb00338eddc8eecb475c6f902",
+  "versionCode": 44,
+  "versionName": "0.25.0",
+  "file": "HikingMaps-0.25.0.apk",
+  "bytes": 11347995,
+  "sha256": "1954b26dc2424364bfa725b1866be3a078aa19dbd9435c631f23a50bef9b4c16",
   "notes": {
-    "en": "Offline maps: the app tries again if they do not load, and says why.",
-    "de": "Offline-Karten: Wenn sie nicht laden, versucht es die App erneut und nennt den Grund."
+    "en": "Navigation: the small bar stays, turns green and also shows the next turn and the arrival.",
+    "de": "Navigation: Die kleine Leiste bleibt, wird grün und zeigt zusätzlich die nächste Abzweigung und die Ankunft."
   }
 }
