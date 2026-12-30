@@ -1,11 +1,11 @@
 {
-  "versionCode": 40,
-  "versionName": "0.22.0",
-  "file": "HikingMaps-0.22.0.apk",
-  "bytes": 11254135,
-  "sha256": "2284b955fe68a41f95d3e77464efed46cb8dff56c4d08bef1eb4327addd8947d",
+  "versionCode": 41,
+  "versionName": "0.23.0",
+  "file": "HikingMaps-0.23.0.apk",
+  "bytes": 11321011,
+  "sha256": "ffde08983e91b2e084fdbde1114e6a435857b16a56d7a7237c747a0d0ee2b9b3",
   "notes": {
-    "en": "New layer: official avalanche danger levels for the Alps, with the report for each region. Up to three weather layers can be shown at once.",
-    "de": "Neue Ebene: amtliche Lawinengefahr für die Alpen, mit Bericht für jede Region. Bis zu drei Wetterebenen lassen sich gleichzeitig anzeigen."
+    "en": "Avalanche reports for Norway, and for France with your own Météo-France key.",
+    "de": "Lawinenberichte für Norwegen, und für Frankreich mit eigenem Schlüssel von Météo-France."
   }
 }
