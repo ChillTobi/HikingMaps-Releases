@@ -1,11 +1,11 @@
 {
-  "versionCode": 65,
-  "versionName": "0.33.3",
-  "file": "HikingMaps-0.33.3.apk",
-  "bytes": 12280715,
-  "sha256": "5481f37c4f88832c5ec6e2c5b6e22deda6c3423e7095ef8162aa33de888311e6",
+  "versionCode": 66,
+  "versionName": "0.34.0",
+  "file": "HikingMaps-0.34.0.apk",
+  "bytes": 12280719,
+  "sha256": "3e5fbe85db249716dc0a4e5389169bfac3fe854eb6e133f1bddcaedd9f1e2d9f",
   "notes": {
-    "en": "Tracks with GPS and steps + compass: no more sideways jumps. Saved trips are corrected too.",
-    "de": "Tracks mit GPS und Schritten + Kompass: keine Sprünge zur Seite mehr. Gespeicherte Touren werden auch korrigiert."
+    "en": "Steps + compass: much more reliable walking direction, also in a pocket. GPS now teaches direction and step length.",
+    "de": "Schritte + Kompass: deutlich zuverlässigere Gehrichtung, auch in der Tasche. GPS lernt jetzt Richtung und Schrittlänge an."
   }
 }
