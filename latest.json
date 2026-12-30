@@ -1,11 +1,11 @@
 {
-  "versionCode": 38,
-  "versionName": "0.21.0",
-  "file": "HikingMaps-0.21.0.apk",
-  "bytes": 11132377,
-  "sha256": "953a15c40343e40a056be395f82a1141767ed79bf79c3e6accc282a691866f19",
+  "versionCode": 39,
+  "versionName": "0.21.1",
+  "file": "HikingMaps-0.21.1.apk",
+  "bytes": 11133025,
+  "sha256": "a5f49b91a9f4e413f75026f95555bd4c819c5811478e9effcc2c45397e087d00",
   "notes": {
-    "en": "Snow on the map now shows the depth in centimetres, for all of Europe.",
-    "de": "Schnee auf der Karte zeigt jetzt die Höhe in Zentimetern, für ganz Europa."
+    "en": "Snow depth: the note about avalanches is now shown in red.",
+    "de": "Schneehöhe: Der Hinweis zu Lawinen ist jetzt rot hervorgehoben."
   }
 }
