@@ -1,11 +1,11 @@
 {
-  "versionCode": 63,
-  "versionName": "0.33.1",
-  "file": "HikingMaps-0.33.1.apk",
+  "versionCode": 64,
+  "versionName": "0.33.2",
+  "file": "HikingMaps-0.33.2.apk",
   "bytes": 12264335,
-  "sha256": "9ab614045a4046fb213ec484643eee179de2dd0e64830b0ff3c3a2941adfd123",
+  "sha256": "98333e3c461f9d763d8b4d6bc478241d7621b764adcfb9a128f6f32a50e840b1",
   "notes": {
-    "en": "GPS points no longer have their coordinates on the map. Tap a point to see them.",
-    "de": "GPS-Punkte zeigen ihre Koordinaten nicht mehr auf der Karte. Tippe auf einen Punkt, um sie zu sehen."
+    "en": "Trips: height profile, climbs and walking time now use finer terrain data, so summits are no longer cut off.",
+    "de": "Touren: Höhenprofil, Auf- und Abstieg und Gehzeit nutzen jetzt genauere Geländedaten. Gipfel werden nicht mehr abgeschnitten."
   }
 }
