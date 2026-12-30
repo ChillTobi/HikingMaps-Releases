@@ -1,11 +1,11 @@
 {
-  "versionCode": 56,
-  "versionName": "0.32.2",
-  "file": "HikingMaps-0.32.2.apk",
-  "bytes": 11530715,
-  "sha256": "0a27b6a1e1d61c04a938910013be6c495c70edc72e416fad82becf03f28693e9",
+  "versionCode": 57,
+  "versionName": "0.32.3",
+  "file": "HikingMaps-0.32.3.apk",
+  "bytes": 11528615,
+  "sha256": "ecb3e7c952dea9f939408642ac903d19f2957c11e139c46992d8354612758354",
   "notes": {
-    "en": "All tabs now open to the full height.",
-    "de": "Alle Tabs öffnen sich jetzt in voller Höhe."
+    "en": "Maps: a switch turns offline maps on and off for both map types.",
+    "de": "Karten: Ein Schalter schaltet die Offline-Karten für beide Kartentypen ein und aus."
   }
 }
