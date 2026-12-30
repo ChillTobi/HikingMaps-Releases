@@ -1,11 +1,11 @@
 {
-  "versionCode": 62,
-  "versionName": "0.33.0",
-  "file": "HikingMaps-0.33.0.apk",
+  "versionCode": 63,
+  "versionName": "0.33.1",
+  "file": "HikingMaps-0.33.1.apk",
   "bytes": 12264335,
-  "sha256": "9ac34d6a8b7fd0b672abb7e0354bb3c0868504d3622979f1126d7749fa42e57f",
+  "sha256": "9ab614045a4046fb213ec484643eee179de2dd0e64830b0ff3c3a2941adfd123",
   "notes": {
-    "en": "16 new languages, from Albanian to Ukrainian. New offline map: Canary Islands. Portugal now has contour lines for Madeira.",
-    "de": "16 neue Sprachen, von Albanisch bis Ukrainisch. Neue Offline-Karte: Kanarische Inseln. Portugal hat jetzt Höhenlinien für Madeira."
+    "en": "GPS points no longer have their coordinates on the map. Tap a point to see them.",
+    "de": "GPS-Punkte zeigen ihre Koordinaten nicht mehr auf der Karte. Tippe auf einen Punkt, um sie zu sehen."
   }
 }
