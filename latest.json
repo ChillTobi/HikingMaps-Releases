@@ -1,11 +1,11 @@
 {
-  "versionCode": 59,
-  "versionName": "0.32.5",
-  "file": "HikingMaps-0.32.5.apk",
-  "bytes": 11531879,
-  "sha256": "715a02397199d7881ba76465aee050f48a398ed1c891295189383a3b8085ac28",
+  "versionCode": 60,
+  "versionName": "0.32.6",
+  "file": "HikingMaps-0.32.6.apk",
+  "bytes": 11531275,
+  "sha256": "8a43f084aebb49b0ab80cf3453770ab92b075717adc2a075ce1468623800e5a3",
   "notes": {
-    "en": "Waypoints are smaller when zoomed out. Delete all asks twice.",
-    "de": "Wegpunkte sind herausgezoomt kleiner. „Alle löschen“ fragt zweimal nach."
+    "en": "Legend: the unnecessary option to highlight your own waypoints is gone.",
+    "de": "Legende: Die unnötige Option, eigene Wegpunkte hervorzuheben, ist entfernt."
   }
 }
