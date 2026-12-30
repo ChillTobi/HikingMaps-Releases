@@ -1,11 +1,11 @@
 {
-  "versionCode": 60,
-  "versionName": "0.32.6",
-  "file": "HikingMaps-0.32.6.apk",
-  "bytes": 11531275,
-  "sha256": "8a43f084aebb49b0ab80cf3453770ab92b075717adc2a075ce1468623800e5a3",
+  "versionCode": 61,
+  "versionName": "0.32.7",
+  "file": "HikingMaps-0.32.7.apk",
+  "bytes": 11529691,
+  "sha256": "56d78a869fdc1bf792c943b221fe9790d0d52dcecf97cff7269c047f06a7beca",
   "notes": {
-    "en": "Legend: the unnecessary option to highlight your own waypoints is gone.",
-    "de": "Legende: Die unnötige Option, eigene Wegpunkte hervorzuheben, ist entfernt."
+    "en": "GPX export under Trips now saves only trips. Waypoints are exported under Waypoints.",
+    "de": "GPX-Export unter Touren speichert jetzt nur Touren. Wegpunkte exportierst du unter Wegpunkte."
   }
 }
