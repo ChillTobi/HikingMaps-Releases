@@ -1,11 +1,11 @@
 {
-  "versionCode": 52,
-  "versionName": "0.30.0",
-  "file": "HikingMaps-0.30.0.apk",
-  "bytes": 11461719,
-  "sha256": "5672f855d1e58f40017cee90d7de6e0cfe9caa60d60fb47ba5c068f24a62946a",
+  "versionCode": 53,
+  "versionName": "0.31.0",
+  "file": "HikingMaps-0.31.0.apk",
+  "bytes": 11467247,
+  "sha256": "dbb2e0c83637179991705d3ff7627ca192b732b1c9ddbdb1589b70f45e54ee99",
   "notes": {
-    "en": "New waypoint types: mushrooms, plants, animals, bushcraft, fishing and hunting. They are private by default.",
-    "de": "Neue Wegpunkt-Arten: Pilze, Pflanzen, Tiere, Bushcraft, Angeln und Jagd. Sie sind standardmäßig privat."
+    "en": "Waypoints can be hidden on the map, one by one or all at once. New waypoint type: climbing.",
+    "de": "Wegpunkte lassen sich auf der Karte ausblenden, einzeln oder alle zusammen. Neue Wegpunkt-Art: Klettern."
   }
 }
