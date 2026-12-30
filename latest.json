@@ -1,11 +1,11 @@
 {
-  "versionCode": 64,
-  "versionName": "0.33.2",
-  "file": "HikingMaps-0.33.2.apk",
-  "bytes": 12264335,
-  "sha256": "98333e3c461f9d763d8b4d6bc478241d7621b764adcfb9a128f6f32a50e840b1",
+  "versionCode": 65,
+  "versionName": "0.33.3",
+  "file": "HikingMaps-0.33.3.apk",
+  "bytes": 12280715,
+  "sha256": "5481f37c4f88832c5ec6e2c5b6e22deda6c3423e7095ef8162aa33de888311e6",
   "notes": {
-    "en": "Trips: height profile, climbs and walking time now use finer terrain data, so summits are no longer cut off.",
-    "de": "Touren: Höhenprofil, Auf- und Abstieg und Gehzeit nutzen jetzt genauere Geländedaten. Gipfel werden nicht mehr abgeschnitten."
+    "en": "Tracks with GPS and steps + compass: no more sideways jumps. Saved trips are corrected too.",
+    "de": "Tracks mit GPS und Schritten + Kompass: keine Sprünge zur Seite mehr. Gespeicherte Touren werden auch korrigiert."
   }
 }
