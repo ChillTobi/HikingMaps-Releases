@@ -1,11 +1,11 @@
 {
-  "versionCode": 55,
-  "versionName": "0.32.1",
-  "file": "HikingMaps-0.32.1.apk",
+  "versionCode": 56,
+  "versionName": "0.32.2",
+  "file": "HikingMaps-0.32.2.apk",
   "bytes": 11530715,
-  "sha256": "e8753520661988d37609437c8e5d70a793c3cf0c3439735a140dc442a86287d5",
+  "sha256": "0a27b6a1e1d61c04a938910013be6c495c70edc72e416fad82becf03f28693e9",
   "notes": {
-    "en": "Updates no longer fail when a newer version has been published in the meantime.",
-    "de": "Updates schlagen nicht mehr fehl, wenn inzwischen eine neuere Version erschienen ist."
+    "en": "All tabs now open to the full height.",
+    "de": "Alle Tabs öffnen sich jetzt in voller Höhe."
   }
 }
