@@ -1,11 +1,11 @@
 {
-  "versionCode": 57,
-  "versionName": "0.32.3",
-  "file": "HikingMaps-0.32.3.apk",
-  "bytes": 11528615,
-  "sha256": "ecb3e7c952dea9f939408642ac903d19f2957c11e139c46992d8354612758354",
+  "versionCode": 58,
+  "versionName": "0.32.4",
+  "file": "HikingMaps-0.32.4.apk",
+  "bytes": 11530407,
+  "sha256": "31fd535ad435528539238ad7c58b65b9b09d65376f57e9fd17e57a880dc6ae9f",
   "notes": {
-    "en": "Maps: a switch turns offline maps on and off for both map types.",
-    "de": "Karten: Ein Schalter schaltet die Offline-Karten für beide Kartentypen ein und aus."
+    "en": "Offline OpenTopoMap: fixes for a map that stays empty.",
+    "de": "Offline-OpenTopoMap: Korrekturen für eine Karte, die leer bleibt."
   }
 }
