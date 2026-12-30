@@ -1,11 +1,11 @@
 {
-  "versionCode": 44,
-  "versionName": "0.25.0",
-  "file": "HikingMaps-0.25.0.apk",
+  "versionCode": 45,
+  "versionName": "0.25.1",
+  "file": "HikingMaps-0.25.1.apk",
   "bytes": 11347995,
-  "sha256": "1954b26dc2424364bfa725b1866be3a078aa19dbd9435c631f23a50bef9b4c16",
+  "sha256": "4a6f669df834ec52e41206a4d12d394360083393a9fccc26a47410cefbab6e55",
   "notes": {
-    "en": "Navigation: the small bar stays, turns green and also shows the next turn and the arrival.",
-    "de": "Navigation: Die kleine Leiste bleibt, wird grün und zeigt zusätzlich die nächste Abzweigung und die Ankunft."
+    "en": "The note that location is switched off now disappears as soon as you switch it on.",
+    "de": "Der Hinweis, dass der Standort ausgeschaltet ist, verschwindet jetzt sofort, wenn du ihn einschaltest."
   }
 }
