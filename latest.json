@@ -1,11 +1,11 @@
 {
-  "versionCode": 39,
-  "versionName": "0.21.1",
-  "file": "HikingMaps-0.21.1.apk",
-  "bytes": 11133025,
-  "sha256": "a5f49b91a9f4e413f75026f95555bd4c819c5811478e9effcc2c45397e087d00",
+  "versionCode": 40,
+  "versionName": "0.22.0",
+  "file": "HikingMaps-0.22.0.apk",
+  "bytes": 11254135,
+  "sha256": "2284b955fe68a41f95d3e77464efed46cb8dff56c4d08bef1eb4327addd8947d",
   "notes": {
-    "en": "Snow depth: the note about avalanches is now shown in red.",
-    "de": "Schneehöhe: Der Hinweis zu Lawinen ist jetzt rot hervorgehoben."
+    "en": "New layer: official avalanche danger levels for the Alps, with the report for each region. Up to three weather layers can be shown at once.",
+    "de": "Neue Ebene: amtliche Lawinengefahr für die Alpen, mit Bericht für jede Region. Bis zu drei Wetterebenen lassen sich gleichzeitig anzeigen."
   }
 }
