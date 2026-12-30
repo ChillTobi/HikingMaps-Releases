@@ -1,11 +1,11 @@
 {
-  "versionCode": 49,
-  "versionName": "0.27.1",
-  "file": "HikingMaps-0.27.1.apk",
-  "bytes": 11375823,
-  "sha256": "0d9362594780ed5ab56a4b66a7db6ee45bc96e1d0ee148c8aa37de5132a96e31",
+  "versionCode": 50,
+  "versionName": "0.28.0",
+  "file": "HikingMaps-0.28.0.apk",
+  "bytes": 11398291,
+  "sha256": "30f28afc083c2dea2fe0c46f26b14f80a900daccb9f4888353875b188d360474",
   "notes": {
-    "en": "Navigation: a new route shows only distance, time and Start. Tap the arrow for the rest.",
-    "de": "Navigation: Eine neue Route zeigt nur Strecke, Zeit und Starten. Der Pfeil öffnet den Rest."
+    "en": "New signs under Legend: campsites, camper sites and trekking camps from the offline maps.",
+    "de": "Neue Zeichen unter Legende: Campingplätze, Wohnmobilstellplätze und Trekkingplätze aus den Offline-Karten."
   }
 }
