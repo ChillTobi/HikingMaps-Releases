@@ -1,11 +1,11 @@
 {
-  "versionCode": 46,
-  "versionName": "0.25.2",
-  "file": "HikingMaps-0.25.2.apk",
-  "bytes": 11347995,
-  "sha256": "186986c59db849a786405faa490509dd237118659dcafa3d690f5396120ed675",
+  "versionCode": 47,
+  "versionName": "0.26.0",
+  "file": "HikingMaps-0.26.0.apk",
+  "bytes": 11370267,
+  "sha256": "57fc91a041ce2e6aec83134d113f749fee3f36d4b76744702ccd6f71987799cf",
   "notes": {
-    "en": "The buttons on the map no longer overlap the compass while navigating.",
-    "de": "Die Knöpfe auf der Karte überdecken beim Navigieren nicht mehr den Kompass."
+    "en": "Navigation: country roads are avoided properly, and a long press on the map adds stops on the way.",
+    "de": "Navigation: Landstraßen werden jetzt richtig gemieden, und langes Drücken auf die Karte fügt Zwischenziele hinzu."
   }
 }
