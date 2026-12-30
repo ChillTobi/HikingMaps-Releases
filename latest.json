@@ -1,11 +1,11 @@
 {
-  "versionCode": 48,
-  "versionName": "0.27.0",
-  "file": "HikingMaps-0.27.0.apk",
+  "versionCode": 49,
+  "versionName": "0.27.1",
+  "file": "HikingMaps-0.27.1.apk",
   "bytes": 11375823,
-  "sha256": "db38aa5776274c890802bd6b233b42a8e52bdaa961b9f1198e443d11b7abd118",
+  "sha256": "0d9362594780ed5ab56a4b66a7db6ee45bc96e1d0ee148c8aa37de5132a96e31",
   "notes": {
-    "en": "Navigation: choose the shortest way, or tap the alternative route shown in grey.",
-    "de": "Navigation: Du kannst den kürzesten Weg wählen oder die grau gezeigte Alternative antippen."
+    "en": "Navigation: a new route shows only distance, time and Start. Tap the arrow for the rest.",
+    "de": "Navigation: Eine neue Route zeigt nur Strecke, Zeit und Starten. Der Pfeil öffnet den Rest."
   }
 }
