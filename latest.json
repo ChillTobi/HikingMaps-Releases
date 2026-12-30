@@ -1,11 +1,11 @@
 {
-  "versionCode": 45,
-  "versionName": "0.25.1",
-  "file": "HikingMaps-0.25.1.apk",
+  "versionCode": 46,
+  "versionName": "0.25.2",
+  "file": "HikingMaps-0.25.2.apk",
   "bytes": 11347995,
-  "sha256": "4a6f669df834ec52e41206a4d12d394360083393a9fccc26a47410cefbab6e55",
+  "sha256": "186986c59db849a786405faa490509dd237118659dcafa3d690f5396120ed675",
   "notes": {
-    "en": "The note that location is switched off now disappears as soon as you switch it on.",
-    "de": "Der Hinweis, dass der Standort ausgeschaltet ist, verschwindet jetzt sofort, wenn du ihn einschaltest."
+    "en": "The buttons on the map no longer overlap the compass while navigating.",
+    "de": "Die Knöpfe auf der Karte überdecken beim Navigieren nicht mehr den Kompass."
   }
 }
