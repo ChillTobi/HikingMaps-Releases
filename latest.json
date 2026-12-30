@@ -1,11 +1,11 @@
 {
-  "versionCode": 42,
-  "versionName": "0.24.0",
-  "file": "HikingMaps-0.24.0.apk",
-  "bytes": 11342043,
-  "sha256": "acdd449ae0a411ac5a6b4a2aa3f570d0aecc62014d67aae3d33ccb7965908406",
+  "versionCode": 43,
+  "versionName": "0.24.1",
+  "file": "HikingMaps-0.24.1.apk",
+  "bytes": 11347531,
+  "sha256": "fbf04bfef10150634f4f42a3a6cedf90d8d951dfb00338eddc8eecb475c6f902",
   "notes": {
-    "en": "The bar above the map can be minimized, beside the compass. Snow depth: new colour from 300 cm.",
-    "de": "Die Leiste über der Karte lässt sich verkleinern und steht dann neben dem Kompass. Schneehöhe: neue Farbe ab 300 cm."
+    "en": "Offline maps: the app tries again if they do not load, and says why.",
+    "de": "Offline-Karten: Wenn sie nicht laden, versucht es die App erneut und nennt den Grund."
   }
 }
