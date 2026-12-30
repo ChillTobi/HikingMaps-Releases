@@ -1,11 +1,11 @@
 {
-  "versionCode": 47,
-  "versionName": "0.26.0",
-  "file": "HikingMaps-0.26.0.apk",
-  "bytes": 11370267,
-  "sha256": "57fc91a041ce2e6aec83134d113f749fee3f36d4b76744702ccd6f71987799cf",
+  "versionCode": 48,
+  "versionName": "0.27.0",
+  "file": "HikingMaps-0.27.0.apk",
+  "bytes": 11375823,
+  "sha256": "db38aa5776274c890802bd6b233b42a8e52bdaa961b9f1198e443d11b7abd118",
   "notes": {
-    "en": "Navigation: country roads are avoided properly, and a long press on the map adds stops on the way.",
-    "de": "Navigation: Landstraßen werden jetzt richtig gemieden, und langes Drücken auf die Karte fügt Zwischenziele hinzu."
+    "en": "Navigation: choose the shortest way, or tap the alternative route shown in grey.",
+    "de": "Navigation: Du kannst den kürzesten Weg wählen oder die grau gezeigte Alternative antippen."
   }
 }
