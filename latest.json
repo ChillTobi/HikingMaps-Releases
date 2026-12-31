@@ -1,11 +1,11 @@
 {
-  "versionCode": 68,
-  "versionName": "0.35.0",
-  "file": "HikingMaps-0.35.0.apk",
-  "bytes": 12341043,
-  "sha256": "90fdca432e202a1fad5598a97d22fa0afd3bf833158a39874ee7c4a36b7b077a",
+  "versionCode": 69,
+  "versionName": "0.36.0",
+  "file": "HikingMaps-0.36.0.apk",
+  "bytes": 12335999,
+  "sha256": "57463406565b344eb3ee1b0a3c8fc833bab3885e91564b4834fab9cc6de1eafa",
   "notes": {
-    "en": "Step history: elevation and speed, saving to your folder and loading again, and days and weeks of any month or year.",
-    "de": "Schritt-Verlauf: Höhe und Tempo, Speichern im eigenen Ordner und Laden, dazu Tage und Wochen jedes Monats oder Jahres."
+    "en": "Trips show their own steps, walking time and speed. The step history can be saved under a name. Shorter explanations.",
+    "de": "Touren zeigen eigene Schritte, Gehzeit und Tempo. Der Schrittverlauf lässt sich unter einem Namen speichern. Kürzere Erklärungen."
   }
 }
