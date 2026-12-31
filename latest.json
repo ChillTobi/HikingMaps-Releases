@@ -1,11 +1,11 @@
 {
-  "versionCode": 70,
-  "versionName": "0.36.1",
-  "file": "HikingMaps-0.36.1.apk",
-  "bytes": 12335999,
-  "sha256": "321736ad89c22f88dda38baa923bad3026765241e1a4abc51b03b3b81e072ddb",
+  "versionCode": 71,
+  "versionName": "0.37.0",
+  "file": "HikingMaps-0.37.0.apk",
+  "bytes": 12361215,
+  "sha256": "4d88edcf69a7f3b53bd2447e50c622e691c7f1fe8fc66312b9101834cf319800",
   "notes": {
-    "en": "Large compass: shows all information with GPS off too.",
-    "de": "Großer Kompass: Zeigt alle Angaben jetzt auch bei ausgeschaltetem GPS."
+    "en": "New: coordinate grid (degrees or UTM) and wind direction above the map. Coordinates show N, E, S and W.",
+    "de": "Neu: Koordinatengitter (Grad oder UTM) und Windrichtung über der Karte. Koordinaten mit N, E, S und W."
   }
 }
