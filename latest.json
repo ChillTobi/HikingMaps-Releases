@@ -1,11 +1,11 @@
 {
-  "versionCode": 67,
-  "versionName": "0.34.1",
-  "file": "HikingMaps-0.34.1.apk",
-  "bytes": 12280719,
-  "sha256": "d718727c5cbb9d2270fb76734cf726f1af1d95828a248d32ade2d369351a05bc",
+  "versionCode": 68,
+  "versionName": "0.35.0",
+  "file": "HikingMaps-0.35.0.apk",
+  "bytes": 12341043,
+  "sha256": "90fdca432e202a1fad5598a97d22fa0afd3bf833158a39874ee7c4a36b7b077a",
   "notes": {
-    "en": "Track: points are only saved once GPS has settled, so no more wrong first points.",
-    "de": "Track: Punkte werden erst gespeichert, wenn GPS sich eingependelt hat. Keine falschen ersten Punkte mehr."
+    "en": "Step history: elevation and speed, saving to your folder and loading again, and days and weeks of any month or year.",
+    "de": "Schritt-Verlauf: Höhe und Tempo, Speichern im eigenen Ordner und Laden, dazu Tage und Wochen jedes Monats oder Jahres."
   }
 }
