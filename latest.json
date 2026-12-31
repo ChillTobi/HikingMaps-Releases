@@ -1,11 +1,11 @@
 {
-  "versionCode": 74,
-  "versionName": "0.37.3",
-  "file": "HikingMaps-0.37.3.apk",
-  "bytes": 12364651,
-  "sha256": "f5d96be020eddd11154d6f7eb6d91dd443f0bf3e49f7612b521a69db96cbd6ce",
+  "versionCode": 75,
+  "versionName": "0.37.4",
+  "file": "HikingMaps-0.37.4.apk",
+  "bytes": 12364647,
+  "sha256": "375036d2894e419cbbcd3e7cceaa0aff632ddb3ad8110d1f3177f40bf6922ad9",
   "notes": {
-    "en": "The GPS symbol now shows a position as soon as it is on the map.",
-    "de": "Das GPS-Symbol zeigt eine Position jetzt an, sobald sie auf der Karte ist."
+    "en": "Tracks no longer start at a rough position from the mobile network, if location was off at first.",
+    "de": "Tracks beginnen nicht mehr an einer ungenauen Position aus dem Mobilfunknetz, wenn der Standort zuerst aus war."
   }
 }
