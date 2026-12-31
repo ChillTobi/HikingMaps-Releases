@@ -1,11 +1,11 @@
 {
-  "versionCode": 72,
-  "versionName": "0.37.1",
-  "file": "HikingMaps-0.37.1.apk",
+  "versionCode": 73,
+  "versionName": "0.37.2",
+  "file": "HikingMaps-0.37.2.apk",
   "bytes": 12364651,
-  "sha256": "7ab7cde400daadf2a1881708f3954400afd0224b1c687e3e844dc0c1a0725283",
+  "sha256": "3db7a73c932543d2f00145cde44121194765388b0a0154e133abf9ec0986d25b",
   "notes": {
-    "en": "The wind arrows around you now match the wind above the map, and its direction is shown.",
-    "de": "Die Windpfeile rund um dich passen jetzt zum Wind über der Karte, und die Windrichtung wird angezeigt."
+    "en": "Tracks: no wandering while you stand still, no breaks after a wrong direction, and no lost steps after pauses.",
+    "de": "Tracks: kein Umherwandern im Stehen, keine Lücken nach falscher Richtung und keine verlorenen Schritte nach Pausen."
   }
 }
