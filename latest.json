@@ -1,11 +1,11 @@
 {
-  "versionCode": 69,
-  "versionName": "0.36.0",
-  "file": "HikingMaps-0.36.0.apk",
+  "versionCode": 70,
+  "versionName": "0.36.1",
+  "file": "HikingMaps-0.36.1.apk",
   "bytes": 12335999,
-  "sha256": "57463406565b344eb3ee1b0a3c8fc833bab3885e91564b4834fab9cc6de1eafa",
+  "sha256": "321736ad89c22f88dda38baa923bad3026765241e1a4abc51b03b3b81e072ddb",
   "notes": {
-    "en": "Trips show their own steps, walking time and speed. The step history can be saved under a name. Shorter explanations.",
-    "de": "Touren zeigen eigene Schritte, Gehzeit und Tempo. Der Schrittverlauf lässt sich unter einem Namen speichern. Kürzere Erklärungen."
+    "en": "Large compass: shows all information with GPS off too.",
+    "de": "Großer Kompass: Zeigt alle Angaben jetzt auch bei ausgeschaltetem GPS."
   }
 }
