@@ -1,11 +1,11 @@
 {
-  "versionCode": 80,
-  "versionName": "0.38.3",
-  "file": "HikingMaps-0.38.3.apk",
-  "bytes": 12491427,
-  "sha256": "736a66aa0d73bc1d161c5162c265dfa1cb34eae0f25dbb680cf62cef22291e50",
+  "versionCode": 81,
+  "versionName": "0.39.0",
+  "file": "HikingMaps-0.39.0.apk",
+  "bytes": 12500203,
+  "sha256": "3aea36bc9beba93d76a57b6dfcfd4d7dda43790ae510b4ef777a7d9e18ca7fe3",
   "notes": {
-    "en": "Emergency is now directly above the step counter.",
-    "de": "Notfall steht jetzt direkt über dem Schrittzähler."
+    "en": "Emergency: the question before the alarm is quieter and yellow, and can be answered on the locked screen.",
+    "de": "Notfall: Die Frage vor dem Alarm ist leiser und gelb und lässt sich auf dem Sperrbildschirm beantworten."
   }
 }
