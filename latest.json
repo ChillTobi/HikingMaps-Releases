@@ -1,11 +1,11 @@
 {
-  "versionCode": 77,
-  "versionName": "0.38.0",
-  "file": "HikingMaps-0.38.0.apk",
-  "bytes": 12491555,
-  "sha256": "5d6b97c8eaa6e34ef0347de760f620b57548f220387f24f9102ad3c830f96f39",
+  "versionCode": 78,
+  "versionName": "0.38.1",
+  "file": "HikingMaps-0.38.1.apk",
+  "bytes": 12492619,
+  "sha256": "6883433267a23e02ee0963df8e40562764ee619f9079ce8b5b8d4492506dbc7b",
   "notes": {
-    "en": "Emergency alarm (under Tracking): if your phone suddenly is not moved any more, it asks whether you are OK and otherwise sends an SMS with your position to your contacts.",
-    "de": "Notfall-Alarm (unter Ortung): Wird dein Handy plötzlich nicht mehr bewegt, fragt es, ob es dir gut geht, und schickt sonst deinen Kontakten eine SMS mit deiner Position."
+    "en": "Emergency: shorter text; the button for the alarm is red and asks first.",
+    "de": "Notfall: kürzerer Text; der Knopf „Alarm auslösen“ ist rot und fragt vorher nach."
   }
 }
