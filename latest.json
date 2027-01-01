@@ -1,11 +1,11 @@
 {
-  "versionCode": 83,
-  "versionName": "0.39.2",
-  "file": "HikingMaps-0.39.2.apk",
+  "versionCode": 84,
+  "versionName": "0.39.3",
+  "file": "HikingMaps-0.39.3.apk",
   "bytes": 12503159,
-  "sha256": "6aa821d995a470222e49d28187e222db10974bca5dbe9b6b2cc798c0deebca2d",
+  "sha256": "f9dce3709628e3a1edcb5cd79df2f63e0b0c6f897d5401bed705624e80734a55",
   "notes": {
-    "en": "Emergency: the button “I'm OK” is shorter.",
-    "de": "Notfall: Der Knopf „Mir geht es gut“ ist kürzer."
+    "en": "Emergency: the red screen lists only the contacts who got the SMS.",
+    "de": "Notfall: Der rote Bildschirm zeigt nur noch die Kontakte, die die SMS bekommen haben."
   }
 }
