@@ -1,11 +1,11 @@
 {
-  "versionCode": 79,
-  "versionName": "0.38.2",
-  "file": "HikingMaps-0.38.2.apk",
+  "versionCode": 80,
+  "versionName": "0.38.3",
+  "file": "HikingMaps-0.38.3.apk",
   "bytes": 12491427,
-  "sha256": "28d36ed024dde954d7ac03ce143e5bbb5fff1695be387cd6b3cb2ad273056c6d",
+  "sha256": "736a66aa0d73bc1d161c5162c265dfa1cb34eae0f25dbb680cf62cef22291e50",
   "notes": {
-    "en": "Emergency: shorter note.",
-    "de": "Notfall: kürzerer Hinweis."
+    "en": "Emergency is now directly above the step counter.",
+    "de": "Notfall steht jetzt direkt über dem Schrittzähler."
   }
 }
