@@ -1,11 +1,11 @@
 {
-  "versionCode": 88,
-  "versionName": "0.41.1",
-  "file": "HikingMaps-0.41.1.apk",
-  "bytes": 12519543,
-  "sha256": "40cb50840a46cbe0f5c13615dfd9b3df5ff23a9e5cc75793761b84b236c4090a",
+  "versionCode": 89,
+  "versionName": "0.41.2",
+  "file": "HikingMaps-0.41.2.apk",
+  "bytes": 12540651,
+  "sha256": "3f5a280013b25126d48a05d15c94f52897cfbb2845e6e602046d89bb93ce8e87",
   "notes": {
-    "en": "Emergency: between the signals, the red screen stays on, dimmed to match the light around.",
-    "de": "Notfall: Zwischen den Signalen bleibt der rote Bildschirm an, gedimmt je nach Umgebungslicht."
+    "en": "Emergency: SOS button on the map, a notice on the locked screen that the alarm is on, and the test SMS asks twice.",
+    "de": "Notfall: SOS-Knopf auf der Karte, Hinweis auf dem Sperrbildschirm, dass der Alarm an ist, und die Test-SMS fragt zweimal nach."
   }
 }
