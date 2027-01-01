@@ -1,11 +1,11 @@
 {
-  "versionCode": 81,
-  "versionName": "0.39.0",
-  "file": "HikingMaps-0.39.0.apk",
-  "bytes": 12500203,
-  "sha256": "3aea36bc9beba93d76a57b6dfcfd4d7dda43790ae510b4ef777a7d9e18ca7fe3",
+  "versionCode": 82,
+  "versionName": "0.39.1",
+  "file": "HikingMaps-0.39.1.apk",
+  "bytes": 12506543,
+  "sha256": "b5fb5af87ab7baee14616542790aae710a7232b5198b77df314840e0e64b4b21",
   "notes": {
-    "en": "Emergency: the question before the alarm is quieter and yellow, and can be answered on the locked screen.",
-    "de": "Notfall: Die Frage vor dem Alarm ist leiser und gelb und lässt sich auf dem Sperrbildschirm beantworten."
+    "en": "Emergency: “I'm OK” on the red screen stops the SMS that were not sent yet, and sends the all-clear to the others.",
+    "de": "Notfall: „Mir geht es gut“ auf dem roten Bildschirm stoppt noch nicht gesendete SMS und schickt den anderen eine Entwarnung."
   }
 }
