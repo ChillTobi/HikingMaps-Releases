@@ -1,11 +1,11 @@
 {
-  "versionCode": 87,
-  "versionName": "0.41.0",
-  "file": "HikingMaps-0.41.0.apk",
+  "versionCode": 88,
+  "versionName": "0.41.1",
+  "file": "HikingMaps-0.41.1.apk",
   "bytes": 12519543,
-  "sha256": "2308abe060585b533f6da74c38f169afd67a18e369e5ddd710f50a069979f652",
+  "sha256": "40cb50840a46cbe0f5c13615dfd9b3df5ff23a9e5cc75793761b84b236c4090a",
   "notes": {
-    "en": "Emergency: after the alarm, the app saves power, the screen is dark between the signals, and the SMS is sent again after an hour.",
-    "de": "Notfall: Nach dem Alarm spart die App Strom, der Bildschirm ist zwischen den Signalen dunkel, und die SMS wird nach einer Stunde noch einmal gesendet."
+    "en": "Emergency: between the signals, the red screen stays on, dimmed to match the light around.",
+    "de": "Notfall: Zwischen den Signalen bleibt der rote Bildschirm an, gedimmt je nach Umgebungslicht."
   }
 }
