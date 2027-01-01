@@ -1,11 +1,11 @@
 {
-  "versionCode": 90,
-  "versionName": "0.41.3",
-  "file": "HikingMaps-0.41.3.apk",
-  "bytes": 12540651,
-  "sha256": "f50fd89325950777c5c1b684fc9abdc559d1717ffe70ecbcbc747ce3ce9ae47b",
+  "versionCode": 91,
+  "versionName": "0.41.4",
+  "file": "HikingMaps-0.41.4.apk",
+  "bytes": 12544555,
+  "sha256": "d70a71c8b05f83203bf17793434f11c0271643102eeb6db7ccbb58663b047d6f",
   "notes": {
-    "en": "Emergency: longer SOS button on the map, a notice on the locked screen that the alarm is on, and the test SMS asks twice.",
-    "de": "Notfall: längerer SOS-Knopf auf der Karte, Hinweis auf dem Sperrbildschirm, dass der Alarm an ist, und die Test-SMS fragt zweimal nach."
+    "en": "Emergency: the SOS button is only on the map while the alarm is on, and the access settings for the locked screen stay visible.",
+    "de": "Notfall: Der SOS-Knopf ist nur auf der Karte, wenn der Alarm an ist, und die Zugriffe für den Sperrbildschirm bleiben sichtbar."
   }
 }
