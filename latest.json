@@ -1,11 +1,11 @@
 {
-  "versionCode": 78,
-  "versionName": "0.38.1",
-  "file": "HikingMaps-0.38.1.apk",
-  "bytes": 12492619,
-  "sha256": "6883433267a23e02ee0963df8e40562764ee619f9079ce8b5b8d4492506dbc7b",
+  "versionCode": 79,
+  "versionName": "0.38.2",
+  "file": "HikingMaps-0.38.2.apk",
+  "bytes": 12491427,
+  "sha256": "28d36ed024dde954d7ac03ce143e5bbb5fff1695be387cd6b3cb2ad273056c6d",
   "notes": {
-    "en": "Emergency: shorter text; the button for the alarm is red and asks first.",
-    "de": "Notfall: kürzerer Text; der Knopf „Alarm auslösen“ ist rot und fragt vorher nach."
+    "en": "Emergency: shorter note.",
+    "de": "Notfall: kürzerer Hinweis."
   }
 }
