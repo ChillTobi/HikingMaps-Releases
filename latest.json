@@ -1,11 +1,11 @@
 {
-  "versionCode": 76,
-  "versionName": "0.37.5",
-  "file": "HikingMaps-0.37.5.apk",
-  "bytes": 12364651,
-  "sha256": "6fb41e100db9d2f723d687d4b9cb5c25d028c63eb0f58203d21f4862402781be",
+  "versionCode": 77,
+  "versionName": "0.38.0",
+  "file": "HikingMaps-0.38.0.apk",
+  "bytes": 12491555,
+  "sha256": "5d6b97c8eaa6e34ef0347de760f620b57548f220387f24f9102ad3c830f96f39",
   "notes": {
-    "en": "Steps and compass: the walking direction is found sooner after a break, and bends in the track are kept when it is corrected.",
-    "de": "Schritte und Kompass: Die Gehrichtung stimmt nach einer Pause schneller wieder, und Kurven im Track bleiben beim Korrigieren erhalten."
+    "en": "Emergency alarm (under Tracking): if your phone suddenly is not moved any more, it asks whether you are OK and otherwise sends an SMS with your position to your contacts.",
+    "de": "Notfall-Alarm (unter Ortung): Wird dein Handy plötzlich nicht mehr bewegt, fragt es, ob es dir gut geht, und schickt sonst deinen Kontakten eine SMS mit deiner Position."
   }
 }
