@@ -1,11 +1,11 @@
 {
-  "versionCode": 86,
-  "versionName": "0.40.1",
-  "file": "HikingMaps-0.40.1.apk",
+  "versionCode": 87,
+  "versionName": "0.41.0",
+  "file": "HikingMaps-0.41.0.apk",
   "bytes": 12519543,
-  "sha256": "91c89559a163f75ccc494ec68b88e7087797f5cf3e6f4c29da05c5611bda3e40",
+  "sha256": "2308abe060585b533f6da74c38f169afd67a18e369e5ddd710f50a069979f652",
   "notes": {
-    "en": "Emergency: the SOS signals get rarer with time, so that the battery lasts longer.",
-    "de": "Notfall: Die SOS-Signale werden mit der Zeit seltener, damit der Akku länger hält."
+    "en": "Emergency: after the alarm, the app saves power, the screen is dark between the signals, and the SMS is sent again after an hour.",
+    "de": "Notfall: Nach dem Alarm spart die App Strom, der Bildschirm ist zwischen den Signalen dunkel, und die SMS wird nach einer Stunde noch einmal gesendet."
   }
 }
