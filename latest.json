@@ -1,11 +1,11 @@
 {
-  "versionCode": 75,
-  "versionName": "0.37.4",
-  "file": "HikingMaps-0.37.4.apk",
-  "bytes": 12364647,
-  "sha256": "375036d2894e419cbbcd3e7cceaa0aff632ddb3ad8110d1f3177f40bf6922ad9",
+  "versionCode": 76,
+  "versionName": "0.37.5",
+  "file": "HikingMaps-0.37.5.apk",
+  "bytes": 12364651,
+  "sha256": "6fb41e100db9d2f723d687d4b9cb5c25d028c63eb0f58203d21f4862402781be",
   "notes": {
-    "en": "Tracks no longer start at a rough position from the mobile network, if location was off at first.",
-    "de": "Tracks beginnen nicht mehr an einer ungenauen Position aus dem Mobilfunknetz, wenn der Standort zuerst aus war."
+    "en": "Steps and compass: the walking direction is found sooner after a break, and bends in the track are kept when it is corrected.",
+    "de": "Schritte und Kompass: Die Gehrichtung stimmt nach einer Pause schneller wieder, und Kurven im Track bleiben beim Korrigieren erhalten."
   }
 }
