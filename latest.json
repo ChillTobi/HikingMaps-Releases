@@ -1,11 +1,11 @@
 {
-  "versionCode": 82,
-  "versionName": "0.39.1",
-  "file": "HikingMaps-0.39.1.apk",
-  "bytes": 12506543,
-  "sha256": "b5fb5af87ab7baee14616542790aae710a7232b5198b77df314840e0e64b4b21",
+  "versionCode": 83,
+  "versionName": "0.39.2",
+  "file": "HikingMaps-0.39.2.apk",
+  "bytes": 12503159,
+  "sha256": "6aa821d995a470222e49d28187e222db10974bca5dbe9b6b2cc798c0deebca2d",
   "notes": {
-    "en": "Emergency: “I'm OK” on the red screen stops the SMS that were not sent yet, and sends the all-clear to the others.",
-    "de": "Notfall: „Mir geht es gut“ auf dem roten Bildschirm stoppt noch nicht gesendete SMS und schickt den anderen eine Entwarnung."
+    "en": "Emergency: the button “I'm OK” is shorter.",
+    "de": "Notfall: Der Knopf „Mir geht es gut“ ist kürzer."
   }
 }
