@@ -1,11 +1,11 @@
 {
-  "versionCode": 85,
-  "versionName": "0.40.0",
-  "file": "HikingMaps-0.40.0.apk",
+  "versionCode": 86,
+  "versionName": "0.40.1",
+  "file": "HikingMaps-0.40.1.apk",
   "bytes": 12519543,
-  "sha256": "1e99c80d3d0a09ce6a37e49468d9c8b64b39d7aa3a866fd7b630814efa52d2d8",
+  "sha256": "91c89559a163f75ccc494ec68b88e7087797f5cf3e6f4c29da05c5611bda3e40",
   "notes": {
-    "en": "Emergency: with the alarm, a siren, the blinking screen and SOS signals help others to find you.",
-    "de": "Notfall: Beim Alarm helfen Sirene, blinkender Bildschirm und SOS-Signale anderen, dich zu finden."
+    "en": "Emergency: the SOS signals get rarer with time, so that the battery lasts longer.",
+    "de": "Notfall: Die SOS-Signale werden mit der Zeit seltener, damit der Akku länger hält."
   }
 }
