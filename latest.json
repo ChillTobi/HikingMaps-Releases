@@ -1,11 +1,11 @@
 {
-  "versionCode": 84,
-  "versionName": "0.39.3",
-  "file": "HikingMaps-0.39.3.apk",
-  "bytes": 12503159,
-  "sha256": "f9dce3709628e3a1edcb5cd79df2f63e0b0c6f897d5401bed705624e80734a55",
+  "versionCode": 85,
+  "versionName": "0.40.0",
+  "file": "HikingMaps-0.40.0.apk",
+  "bytes": 12519543,
+  "sha256": "1e99c80d3d0a09ce6a37e49468d9c8b64b39d7aa3a866fd7b630814efa52d2d8",
   "notes": {
-    "en": "Emergency: the red screen lists only the contacts who got the SMS.",
-    "de": "Notfall: Der rote Bildschirm zeigt nur noch die Kontakte, die die SMS bekommen haben."
+    "en": "Emergency: with the alarm, a siren, the blinking screen and SOS signals help others to find you.",
+    "de": "Notfall: Beim Alarm helfen Sirene, blinkender Bildschirm und SOS-Signale anderen, dich zu finden."
   }
 }
