@@ -1,11 +1,11 @@
 {
-  "versionCode": 92,
-  "versionName": "0.42.0",
-  "file": "HikingMaps-0.42.0.apk",
-  "bytes": 12555267,
-  "sha256": "f6d8e8ae51dc160952cdc1feaf10a4919cd4e57153cbd3ecdb9bf441e5deb214",
+  "versionCode": 93,
+  "versionName": "0.43.0",
+  "file": "HikingMaps-0.43.0.apk",
+  "bytes": 12597184,
+  "sha256": "96e158f831f5d1c2578575433871892ca6a9dcd66eaaea78e2a914752cf45b24",
   "notes": {
-    "en": "Offline maps: check for newer versions of your downloaded maps and update them.",
-    "de": "Offline-Karten: Nach neueren Versionen deiner heruntergeladenen Karten suchen und sie aktualisieren."
+    "en": "Legend: highlight supermarkets, petrol stations, hospitals, pharmacies, banks, drinking water, parking, stops and more within a circle.",
+    "de": "Legende: Supermärkte, Tankstellen, Krankenhäuser, Apotheken, Banken, Trinkwasser, Parkplätze, Haltestellen und mehr im Umkreis hervorheben."
   }
 }
