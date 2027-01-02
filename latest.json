@@ -1,11 +1,11 @@
 {
-  "versionCode": 93,
-  "versionName": "0.43.0",
-  "file": "HikingMaps-0.43.0.apk",
-  "bytes": 12597184,
-  "sha256": "96e158f831f5d1c2578575433871892ca6a9dcd66eaaea78e2a914752cf45b24",
+  "versionCode": 94,
+  "versionName": "0.44.0",
+  "file": "HikingMaps-0.44.0.apk",
+  "bytes": 12599356,
+  "sha256": "22b5cc77fc03262be9a870b0d83c630b2af30dcfb36a40fe0cb03db95764176d",
   "notes": {
-    "en": "Legend: highlight supermarkets, petrol stations, hospitals, pharmacies, banks, drinking water, parking, stops and more within a circle.",
-    "de": "Legende: Supermärkte, Tankstellen, Krankenhäuser, Apotheken, Banken, Trinkwasser, Parkplätze, Haltestellen und mehr im Umkreis hervorheben."
+    "en": "Search: finds places while you type, and * stands for any letters. No more progress bar when you change the radius.",
+    "de": "Suche: findet Orte schon beim Tippen, und * steht für beliebige Buchstaben. Kein Fortschrittsbalken mehr beim Ändern des Umkreises."
   }
 }
