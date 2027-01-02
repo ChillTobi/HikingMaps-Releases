@@ -1,11 +1,11 @@
 {
-  "versionCode": 98,
-  "versionName": "0.44.4",
-  "file": "HikingMaps-0.44.4.apk",
+  "versionCode": 99,
+  "versionName": "0.44.5",
+  "file": "HikingMaps-0.44.5.apk",
   "bytes": 12599356,
-  "sha256": "26fe1cea837fb254d8b5dc062667e08955dc40beafce46a7d544df89503e9640",
+  "sha256": "d6b10f5bb38e9f2d273b041a80c3642ad2ee5cd49676de47c687aec74106ee7b",
   "notes": {
-    "en": "Temperature map: loads faster, is much finer and shows the degrees. Numbers for snow, temperature and wind no longer cover each other.",
-    "de": "Temperaturkarte: lädt schneller, ist viel feiner und zeigt die Grade als Zahl. Die Zahlen für Schnee, Temperatur und Wind verdecken sich nicht mehr."
+    "en": "Navigation uses country roads when neither “Avoid main and country roads” nor “Prefer hiking trails” is on.",
+    "de": "Die Navigation nutzt Landstraßen, wenn weder „Haupt- und Landstraßen meiden“ noch „Wanderwege bevorzugen“ an ist."
   }
 }
