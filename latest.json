@@ -1,11 +1,11 @@
 {
-  "versionCode": 95,
-  "versionName": "0.44.1",
-  "file": "HikingMaps-0.44.1.apk",
+  "versionCode": 96,
+  "versionName": "0.44.2",
+  "file": "HikingMaps-0.44.2.apk",
   "bytes": 12599356,
-  "sha256": "01ac59699d5fc08914b6bda6738aeb4f9ad7f7eadf6db5baf058d3893d30c1d9",
+  "sha256": "ba03fd33b37a38e599e5d692ad308194febcd42330886ffd2575d082b791e7b9",
   "notes": {
-    "en": "The radius panel can be made small. The height is shown for marked places and waypoints. The map credit appears only once after starting the app.",
-    "de": "Das Fenster für den Umkreis lässt sich verkleinern. Die Höhe wird bei markierten Orten und Wegpunkten angezeigt. Der Kartenhinweis erscheint nur noch einmal nach dem Start."
+    "en": "The line with the map sources no longer appears on the map. You find them under Maps, App.",
+    "de": "Die Zeile mit den Kartenquellen erscheint nicht mehr auf der Karte. Du findest sie unter Karten, App."
   }
 }
