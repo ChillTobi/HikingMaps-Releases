@@ -1,11 +1,11 @@
 {
-  "versionCode": 97,
-  "versionName": "0.44.3",
-  "file": "HikingMaps-0.44.3.apk",
+  "versionCode": 98,
+  "versionName": "0.44.4",
+  "file": "HikingMaps-0.44.4.apk",
   "bytes": 12599356,
-  "sha256": "c449307faf06f0963c142de1a08f84c99f898007738f2de506df5c456f93a34f",
+  "sha256": "26fe1cea837fb254d8b5dc062667e08955dc40beafce46a7d544df89503e9640",
   "notes": {
-    "en": "Tap a waypoint, a sight or the start point to show what is around it.",
-    "de": "Tippe auf einen Wegpunkt, eine Sehenswürdigkeit oder den Startpunkt, um Sehenswertes im Umkreis zu zeigen."
+    "en": "Temperature map: loads faster, is much finer and shows the degrees. Numbers for snow, temperature and wind no longer cover each other.",
+    "de": "Temperaturkarte: lädt schneller, ist viel feiner und zeigt die Grade als Zahl. Die Zahlen für Schnee, Temperatur und Wind verdecken sich nicht mehr."
   }
 }
