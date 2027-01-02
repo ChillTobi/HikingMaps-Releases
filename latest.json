@@ -1,11 +1,11 @@
 {
-  "versionCode": 91,
-  "versionName": "0.41.4",
-  "file": "HikingMaps-0.41.4.apk",
-  "bytes": 12544555,
-  "sha256": "d70a71c8b05f83203bf17793434f11c0271643102eeb6db7ccbb58663b047d6f",
+  "versionCode": 92,
+  "versionName": "0.42.0",
+  "file": "HikingMaps-0.42.0.apk",
+  "bytes": 12555267,
+  "sha256": "f6d8e8ae51dc160952cdc1feaf10a4919cd4e57153cbd3ecdb9bf441e5deb214",
   "notes": {
-    "en": "Emergency: the SOS button is only on the map while the alarm is on, and the access settings for the locked screen stay visible.",
-    "de": "Notfall: Der SOS-Knopf ist nur auf der Karte, wenn der Alarm an ist, und die Zugriffe für den Sperrbildschirm bleiben sichtbar."
+    "en": "Offline maps: check for newer versions of your downloaded maps and update them.",
+    "de": "Offline-Karten: Nach neueren Versionen deiner heruntergeladenen Karten suchen und sie aktualisieren."
   }
 }
