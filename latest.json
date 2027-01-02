@@ -1,11 +1,11 @@
 {
-  "versionCode": 94,
-  "versionName": "0.44.0",
-  "file": "HikingMaps-0.44.0.apk",
+  "versionCode": 95,
+  "versionName": "0.44.1",
+  "file": "HikingMaps-0.44.1.apk",
   "bytes": 12599356,
-  "sha256": "22b5cc77fc03262be9a870b0d83c630b2af30dcfb36a40fe0cb03db95764176d",
+  "sha256": "01ac59699d5fc08914b6bda6738aeb4f9ad7f7eadf6db5baf058d3893d30c1d9",
   "notes": {
-    "en": "Search: finds places while you type, and * stands for any letters. No more progress bar when you change the radius.",
-    "de": "Suche: findet Orte schon beim Tippen, und * steht für beliebige Buchstaben. Kein Fortschrittsbalken mehr beim Ändern des Umkreises."
+    "en": "The radius panel can be made small. The height is shown for marked places and waypoints. The map credit appears only once after starting the app.",
+    "de": "Das Fenster für den Umkreis lässt sich verkleinern. Die Höhe wird bei markierten Orten und Wegpunkten angezeigt. Der Kartenhinweis erscheint nur noch einmal nach dem Start."
   }
 }
